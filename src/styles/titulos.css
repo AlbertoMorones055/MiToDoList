@@ -1,0 +1,20 @@
+.titulo-animado {
+  font-size: 2em;
+  color: rgb(45, 175, 52);
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+  display: inline-block;
+  animation: mover-letras 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes mover-letras {
+  from {
+    transform: translateY(0px);
+    letter-spacing: 2px;
+  }
+  to {
+    transform: translateY(8px);
+    letter-spacing: 4px;
+  }
+}

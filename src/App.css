@@ -1,5 +1,98 @@
+.features-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-right: 32px;
+}
+.features-title {
+  font-size: 2rem;
+  color: #2daf34;
+  margin-bottom: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  font-weight: bold;
+
+  animation: mover-letras 1.5s ease-in-out infinite alternate;
+}
+
+.feature-icon {
+  margin-right: 12px;
+  font-size: 1.3em;
+  vertical-align: middle;
+}
+.video-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 64px 0 48px 0;
+  background: none;
+}
+.video-title {
+  font-size: 2em;
+  color: rgb(45, 175, 52);
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+  display: inline-block;
+  animation: mover-letras 1.5s ease-in-out infinite alternate;
+  margin-bottom: 55px; /* Ajusta el valor según el espacio que desees */
+}
+.video-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.functions-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 64px;
+}
+.features-list {
+  list-style: none;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 50px;
+  box-shadow: 0 4px 24px rgba(45, 175, 52, 0.1);
+  font-size: 1.15rem;
+  color: #2daf34;
+  text-align: left;
+  border: 3px solid #2daf34;
+}
+
+.features-list li {
+  padding: 16px 24px;
+  border-bottom: 1px solid #e8f5e9;
+  transition: background 0.2s;
+}
+.features-list li:last-child {
+  border-bottom: none;
+}
+.features-list li:hover {
+  background: #e8f5e9;
+  color: #1e1e1e;
+  box-shadow: 0 16px 48px rgba(45, 175, 52, 0.28),
+    0 4px 16px rgba(0, 0, 0, 0.18);
+}
+.vertical-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
 .App {
   text-align: center;
+  background: #282c34;
+  min-height: 100vh;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  animation: fadeInBg 1.2s;
 }
 
 .App-logo {
@@ -35,4 +128,26 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+@keyframes fadeInBg {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.image-textbox-row-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  margin: 48px 0 32px 0;
+}
+
+.Contenedor_functions {
+  background-color: #282c34;
+  gap: 100px;
 }

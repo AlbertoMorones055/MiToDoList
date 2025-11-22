@@ -1,0 +1,32 @@
+.footer {
+  background-color: #1e1e1e;
+  color: #ccc;
+  padding: 20px 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: rgb(45, 175, 52);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}

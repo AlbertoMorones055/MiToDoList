@@ -1,0 +1,23 @@
+.Button {
+  background-color: #2daf34;
+  border: 4px solid #1e1e1e;
+  border-radius: 50px;
+  box-shadow: 0 8px 32px rgba(45, 175, 52, 0.18), 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px 120px;
+  font-size: 1.6rem;
+  color: #1e1e1e;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  font-weight: 500;
+  max-width: 400px;
+  margin: 0 auto;
+  transition: box-shadow 0.3s;
+  animation: fadeScaleIn 1s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: pointer;
+}
+
+.Button:hover {
+  box-shadow: 0 16px 48px rgba(45, 175, 52, 0.28),
+    0 4px 16px rgba(0, 0, 0, 0.18);
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}

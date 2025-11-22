@@ -1,0 +1,109 @@
+.introduction {
+  background-color: #1e1e1e;
+  border: 2px solid #2daf34;
+  border-radius: 50px;
+  box-shadow: 0 8px 32px rgba(45, 175, 52, 0.18), 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 80px 40px;
+  font-size: 1.6rem;
+  color: rgb(45, 175, 52);
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  font-weight: 500;
+  max-width: 400px;
+  margin: 0;
+  transition: box-shadow 0.3s;
+  animation: fadeScaleIn 1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.introduction:hover {
+  box-shadow: 0 16px 48px rgba(45, 175, 52, 0.28),
+    0 4px 16px rgba(0, 0, 0, 0.18);
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.intro-text {
+  margin-bottom: 18px;
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #2daf34;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.task-add-btn {
+  background: #2daf34;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.task-add-btn:hover {
+  background: #1e8c28;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f6fff7;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.task-list li.task-done span {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.task-list li span {
+  cursor: pointer;
+  flex: 1;
+}
+
+.task-remove-btn {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 12px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.task-remove-btn:hover {
+  background: #ffeaea;
+}

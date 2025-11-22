@@ -1,0 +1,38 @@
+.large-image-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  animation: fadeScaleInImg 1.1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.large-image {
+  width: 100%;
+  height: auto;
+  border-radius: 80px;
+  box-shadow: 0 16px 64px rgba(45, 175, 52, 0.35),
+    /* sombra verde principal más intensa */ 0 4px 16px rgba(0, 0, 0, 0.18),
+    /* sombra negra suave más grande */ 0 2px 8px rgba(45, 175, 52, 0.18); /* sombra verde difusa más visible */
+}
+
+.image-caption {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #666;
+}
+
+.large-image-container :hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+@keyframes fadeScaleInImg {
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

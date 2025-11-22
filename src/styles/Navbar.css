@@ -1,0 +1,92 @@
+/* Estilo básico para el NavBar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #1e1e1e;
+  color: rgb(45, 175, 52);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links li a {
+  color: rgb(45, 175, 52);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar-links li a:hover,
+.navbar-links li a.active {
+  background: #2daf34;
+  color: #fff;
+}
+
+.navbar-button {
+  background-color: #302f2f;
+  color: rgb(45, 175, 52);
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar-button:hover {
+  color: #fff;
+  background: #2daf34;
+}
+
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.logo-icon:hover {
+  filter: brightness(1.2) drop-shadow(0 0 8px #2daf34);
+  transform: scale(1.1);
+}
+
+/* Estilos para los iconos */
+.nav-icon {
+  margin-right: 8px;
+  font-size: 1rem;
+  vertical-align: middle;
+}
+
+.menu-icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.menu-icon:hover {
+  color: #ccc;
+}
+
+/* Responsive - opcional para móviles */
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
